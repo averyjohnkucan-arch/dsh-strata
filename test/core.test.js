@@ -133,6 +133,24 @@ test("run configs apply saved controls once and keep original model paths", () =
   assert.ok(config.args.includes("/model.gguf"));
   assert.deepEqual(p.config.args.slice(-2), ["--kv", "fp16"]);
 });
+test("text-only profiles do not reactivate a saved vision section", () => {
+  const p = createProfile(model, 8190);
+  p.projector = "/saved-mmproj.gguf";
+  p.vision = "off";
+  p.config = {
+    exe: "/engine",
+    args: ["--native", "/model.gguf", "--vision"],
+    vision: { mmproj: p.projector },
+    env: {},
+  };
+  const config = runConfig(p);
+  assert.equal(config.vision, undefined);
+  assert.equal(config.args.includes("--vision"), false);
+  assert.equal(p.projector, "/saved-mmproj.gguf");
+  assert.deepEqual(p.config.vision, { mmproj: p.projector });
+  p.vision = "cpu";
+  assert.deepEqual(runConfig(p).vision, { mmproj: p.projector });
+});
 test("inventory adds multiple complete models on distinct ports and persists them", async (t) => {
   const root = await directory(t),
     service = new StrataService({ dataDir: root });

@@ -148,3 +148,7 @@ See the [upstream release](https://github.com/Niko1221/Strata/releases/tag/v0.2.
 ## CPU limit
 
 In Settings → Models → Strata, set **Cores kept free**. Reserving 2 of 24 available logical CPUs limits model servers, their helpers and tuning to 22 CPUs on their next start. The setting survives DSH restarts and runtime reinstalls. Zero preserves unrestricted behavior. Linux CPU affinity enforces the limit; narrower saved model affinity remains respected.
+
+## Reproduce the preserved Gyro S installation
+
+The [Gyro S restore module](restore/gyro-s/README.md) acquires the pinned model and projector, reproduces its separate MTP runtime, and registers the verified 256K FP16/FP16 profile on a fresh DSH installation. It includes an offline CLI for whole-profile restore installers and preserves the measured engine baseline separately from newer upstream releases.

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "profile": "05df4b88-f49b-4e7d-8e86-86cd0af94e89",
+  "plugin": {
+    "repository": "https://github.com/averyjohnkucan-arch/dsh-strata",
+    "commit": "d8403b604e4f0ecb7ffde5a45e260e330a0d19d6",
+    "version": "0.8.1"
+  },
+  "runtime": {
+    "runtimeVersion": "0.8.0",
+    "pluginVersion": "0.8.0",
+    "platform": "linux",
+    "arch": "x64",
+    "cuda": "13",
+    "strataRelease": "v0.2.9",
+    "controlVersion": "0.1.55",
+    "engineVersion": "0.1.55",
+    "engineSha256": "e4406b474c292c8b52621c803f523ae18dc42c905deda60d5f055740c7ef8925",
+    "fork": {
+      "engineSha256": "35bee447f597fdc41b2c6ccc2048a225d17bc2b7f5b9f126a4cef3fc078aabfe",
+      "legacy": true,
+      "cudaArchitectures": ["120"]
+    }
+  },
+  "license": "Qwen Community License 1.0; download from original publisher, do not relicense weights as MIT",
+  "assets": [
+    {
+      "role": "model",
+      "relative": "Qwen3.8-Flash-Next-Gyro-S-TQ1_0.gguf",
+      "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF/resolve/1ada08422e404aca51ab9df665f089f34c419c6b/Qwen3.8-Flash-Next-Gyro-S-TQ1_0.gguf",
+      "size": 58487015808,
+      "sha256": "c6ea1b08ca312f99095b27588ba35976b53f948268e7f91e7761926aa01d9c87",
+      "md5": "b2fe6dc2e129fa116bb0e18f12449a9e"
+    },
+    {
+      "role": "projector",
+      "relative": "mmproj-F16.gguf",
+      "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF/resolve/1ada08422e404aca51ab9df665f089f34c419c6b/mmproj-F16.gguf",
+      "size": 904004128,
+      "sha256": "f456cd796fdbdef0cadb22710b54e0071b6cdf22c07963365baa898267aec517",
+      "md5": "1d00a269f5793fdaa7384caa6ffc1d76"
+    }
+  ],
+  "mtp": {
+    "repository": "Qwen/Qwen3.8-Flash-Next",
+    "revision": "de4b8e4d43b917e7706784d8bb445c9af86a3540",
+    "sourceDownloadAboutGB": 5,
+    "producer": "Strata Control 0.1.55 tools/mtp_fetch.py + mtp_pack.py --experts q2_0 + mtp_rt.py + setup.refresh_draft_vocab(cjk)",
+    "outputs": [
+      {
+        "name": "experts.bin",
+        "size": 707788800,
+        "sha256": "09398406be61f1f54c93861f449e48b8df0bfccbc9ec9b2b7636775a6ea9244f",
+        "md5": "17a8576de387673b912d0cc8719019da"
+      },
+      {
+        "name": "dense.bin",
+        "size": 116099072,
+        "sha256": "c724dc0b0822ada5d2977bf5bde821605feabaa64ea2e0045b67ca656329070a",
+        "md5": "a16efaf46926cc72e7f376113929594a"
+      },
+      {
+        "name": "dense.txt",
+        "size": 1851,
+        "sha256": "991456cf4eb266eb8a888c349e548d11bc640f5dbd9149439aa9786af0f732fd",
+        "md5": "d3773086e8fadf3c6738efe9125ebe62"
+      },
+      {
+        "name": "draft_vocab.bin",
+        "size": 425196,
+        "sha256": "b1e1d3a7a9e4bf862dcd5923ce661fb59bbd07907e594df5cf86a62ac235cb91",
+        "md5": "4135aad364e18d71caec866dc37d34e7"
+      }
+    ],
+    "producerSha256": {
+      "setup.py": "ae8c7cda7e5968c78822d76f91476fe81d1d803d54e35364041af8f8f6f8f980",
+      "tools/mtp_fetch.py": "f37f419fea347787b42623836461e15f6210e89db4c9c3e5bbe1c853934f91ec",
+      "tools/mtp_pack.py": "322502ce2356122c72c5958e0775e4bbbf22ab804a31a8a63c783388e04b3894",
+      "tools/mtp_rt.py": "2d128e3a62f8f4810e1837cf4292d0e8473c80c384c2f2e10e2c9bfc4e94a531"
+    }
+  }
+}

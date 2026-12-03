@@ -1,0 +1,56 @@
+{
+  "roundtrip": {
+    "passed": true,
+    "files": 6,
+    "settings": {
+      "context": 262144,
+      "kv": "FP16/FP16",
+      "gpu": 0,
+      "cpuSet": "0-21",
+      "vision": "off",
+      "projectorChoice": "selected",
+      "mtpAuto": false,
+      "tuning": {
+        "--kv-resident": "65536",
+        "--prefill": "auto:32768",
+        "--spec": "2",
+        "--vram-reserve-mib": "1200"
+      }
+    },
+    "liveProfileChanged": false,
+    "hashes": "Fresh SHA256/MD5 pass cached by device/inode/stat; imported/exported through real plugin APIs"
+  },
+  "cliRegistration": {
+    "registered": true,
+    "files": 6,
+    "context": 262144,
+    "kv": "FP16/FP16",
+    "mtp": "separate, spec 2",
+    "vision": "off",
+    "serverStarted": false,
+    "repeatRefusedWithoutMutation": true,
+    "profileRegistrySha256": "a4ad4f4ef020de3115621b9d035933381408f9b965ef2efcc511a4cfaa68f5b9"
+  },
+  "harness": {
+    "passed": true,
+    "harnessVersion": "0.2.2-rc.5",
+    "pluginVersion": "0.8.2",
+    "httpStatus": 200,
+    "authenticatedStateRoute": true,
+    "profileCount": 0,
+    "liveProfileChanged": false,
+    "gpuModelLoaded": false
+  },
+  "verificationDate": "2026-12-03",
+  "tests": {
+    "javascriptPassed": 89,
+    "pythonPassed": 47,
+    "fullRemoteMtpRebuild": false,
+    "allSixLocalAssetsFreshSha256Md5": true,
+    "weightProjectorMatchPinnedPublisherLfs": true,
+    "liveProfileUnchanged": true
+  },
+  "baselineNativeExecutableSha256": "e4406b474c292c8b52621c803f523ae18dc42c905deda60d5f055740c7ef8925",
+  "preservationPluginVersion": "0.8.2",
+  "measuredBaselinePluginVersion": "0.8.1"
+}

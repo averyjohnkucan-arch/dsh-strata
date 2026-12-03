@@ -51,6 +51,16 @@ class BridgeTests(unittest.TestCase):
         self.assertNotIn("--spec", config["args"])
         self.assertEqual(self.file.read_bytes(), b"fixture weight bytes")
 
+    def test_selected_projector_is_not_enabled_in_text_only_mode(self):
+        self.profile.update(projector="/saved-mmproj.gguf", vision="off")
+        with patch("bridge.subprocess.run"):
+            config = prepare(self.root / "control", self.payload)
+        self.assertNotIn("vision", config)
+        self.profile["vision"] = "cpu"
+        with patch("bridge.subprocess.run"):
+            config = prepare(self.root / "control", self.payload)
+        self.assertEqual(config["vision"]["mmproj"], "/saved-mmproj.gguf")
+
     def test_flash_next_uses_engine_auto_allocation_without_numeric_tuning_overrides(self):
         self.model["architecture"] = "qwen4exp"
         self.profile["kv"] = "FP16/FP16"

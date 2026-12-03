@@ -1,0 +1,65 @@
+{
+  "format": "dsh-local-model",
+  "version": 1,
+  "engine": "strata",
+  "name": "Qwen 3.8 FN - Gyro S - FP16/FP16 - p2178/d101.2 - p2139/d72.0",
+  "settings": {
+    "context": 262144,
+    "kv": "FP16/FP16",
+    "gpu": 0,
+    "cpuSet": "0-21",
+    "vision": "off",
+    "projectorChoice": "selected",
+    "mtpAuto": false,
+    "tuning": {
+      "--kv-resident": "65536",
+      "--prefill": "auto:32768",
+      "--spec": "2",
+      "--vram-reserve-mib": "1200"
+    }
+  },
+  "files": [
+    {
+      "id": "0",
+      "role": "model",
+      "name": "Qwen3.8-Flash-Next-Gyro-S-TQ1_0.gguf",
+      "size": 58487015808,
+      "md5": "b2fe6dc2e129fa116bb0e18f12449a9e"
+    },
+    {
+      "id": "1",
+      "role": "projector",
+      "name": "mmproj-F16.gguf",
+      "size": 904004128,
+      "md5": "1d00a269f5793fdaa7384caa6ffc1d76"
+    },
+    {
+      "id": "2",
+      "role": "mtp-runtime",
+      "name": "experts.bin",
+      "size": 707788800,
+      "md5": "17a8576de387673b912d0cc8719019da"
+    },
+    {
+      "id": "3",
+      "role": "mtp-runtime",
+      "name": "dense.bin",
+      "size": 116099072,
+      "md5": "a16efaf46926cc72e7f376113929594a"
+    },
+    {
+      "id": "4",
+      "role": "mtp-runtime",
+      "name": "dense.txt",
+      "size": 1851,
+      "md5": "d3773086e8fadf3c6738efe9125ebe62"
+    },
+    {
+      "id": "5",
+      "role": "mtp-runtime",
+      "name": "draft_vocab.bin",
+      "size": 425196,
+      "md5": "4135aad364e18d71caec866dc37d34e7"
+    }
+  ]
+}

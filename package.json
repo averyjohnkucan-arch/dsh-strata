@@ -1,6 +1,6 @@
 {
   "name": "dsh-strata",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Strata model downloads, recursive shard inventory, manual setup and native auto-tuning for DSH.",
   "type": "module",
   "license": "MIT",
@@ -29,7 +29,11 @@
     "docs/*.md",
     "vendor/**",
     "runtime/**",
-    "COMPATIBILITY.md"
+    "COMPATIBILITY.md",
+    "restore/**/*.py",
+    "restore/**/*.mjs",
+    "restore/**/*.json",
+    "restore/**/*.md"
   ],
   "scripts": {
     "build": "node build.mjs",

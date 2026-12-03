@@ -229,7 +229,7 @@ def prepare(source, payload):
         "open_browser": False,
         "env": profile.get("environment", {}),
     }
-    if profile.get("projector"):
+    if profile.get("projector") and profile.get("vision") != "off":
         vision_exe = payload["runtime"].get("visionExecutable") or str(Path(config["exe"]).with_name("strata-vision"))
         config["vision"] = {
             "exe": vision_exe,

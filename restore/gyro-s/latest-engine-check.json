@@ -1,0 +1,57 @@
+{
+  "checkedOn": "2026-12-03",
+  "upstreamRelease": "v0.2.24",
+  "controlVersion": "0.1.72",
+  "engineVersion": "0.1.72",
+  "assets": [
+    {
+      "name": "strata-control-0.1.72-linux-x86_64.tar.gz",
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.24/strata-control-0.1.72-linux-x86_64.tar.gz",
+      "bytes": 90740179,
+      "sha256": "b5aa9de025a8c9c7f4c0b77ef594b19be750e1ad13225b0847aedd3d39f9d709"
+    },
+    {
+      "name": "strata-engine-0.1.72-linux-x86_64-cuda-cuda13.tar.gz",
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.24/strata-engine-0.1.72-linux-x86_64-cuda-cuda13.tar.gz",
+      "bytes": 611878955,
+      "sha256": "76cfe4a048be9d07632a85324f03249985bb140156b5645fcab0281d4dc695be"
+    }
+  ],
+  "archivesDownloadedAndSha256Verified": true,
+  "isolatedSmoke": {
+    "release": "v0.2.24",
+    "engineVersion": "0.1.72",
+    "controlVersion": "0.1.72",
+    "cpuSet": "0-21",
+    "liveProfileChanged": false,
+    "requestMaxTokens": 16,
+    "passed": true,
+    "startupSeconds": 26.02,
+    "responseSeconds": 0.7,
+    "usage": {
+      "prompt_tokens": 26,
+      "completion_tokens": 16,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "finishReason": "length",
+    "processExitCode": 0,
+    "remainingGpuProcesses": ""
+  },
+  "smokeEngineTimings": {
+    "promptTokens": 26,
+    "prefillTokensPerSecond": 50.8,
+    "decodeTokensPerSecond": 89.3,
+    "generatedTokens": 16
+  },
+  "notASustainedBenchmark": true,
+  "visionCaveat": "Copied legacy run.json included a vision section. Upstream enabled vision from it. Source0.8.2 now omits this section and --vision when saved vision is off; regression tests and latest Control launch plan pass. A second GPU test with the corrected text-only plan was not run.",
+  "knownUpstreamIssue": "Standalone engine --help printed usage then exited with SIGSEGV. --version, Control --help/--plan and real generation succeeded.",
+  "baselinePolicy": "0.2.9 is not required merely to run this Gyro S model. Retain it for measured-setting reproducibility; do not silently promote0.2.24 without longer performance/quality and image tests.",
+  "fullNativeContextPrefillTested": false
+}
